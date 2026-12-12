@@ -1,0 +1,24 @@
+# Study regions. bbox = [west, south, east, north] in lon/lat.
+# All boxes and dates are approximate: check each one against imagery before trusting it.
+# Windows are [start, end] (inclusive dates). Keep pre-fire and post-fire windows clear of the fire itself.
+regions:
+  bandipur_2019:
+    description: Bandipur, Karnataka. Dry deciduous forest, fire Feb-Mar 2019.
+    bbox: [76.35, 11.55, 76.80, 11.95]
+    pre: ["2019-02-01", "2019-02-18"]
+    post: ["2019-03-05", "2019-03-25"]
+    modis: ["2019-02-01", "2019-03-31"]
+
+  uttarakhand_2024:
+    description: Kumaon, Uttarakhand. Pine forest, fire season Apr-May 2024.
+    bbox: [79.30, 29.20, 79.70, 29.50]
+    pre: ["2024-03-15", "2024-04-20"]   # widened: only 2 clean scenes in Apr 1-20
+    post: ["2024-05-15", "2024-06-10"]
+    modis: ["2024-04-01", "2024-06-30"]
+
+  similipal_2021:
+    description: Similipal, Odisha. Sal forest, fire Feb-Mar 2021. Dates NOT yet verified.
+    bbox: [86.00, 21.60, 86.70, 22.10]
+    pre: ["2021-01-15", "2021-02-10"]
+    post: ["2021-03-15", "2021-04-10"]
+    modis: ["2021-02-01", "2021-03-31"]
